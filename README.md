@@ -177,14 +177,14 @@ In flight:
 <!--RECENT:START-->
 | Date | Project | PR |
 | --- | --- | --- |
-| 2026-11-23 | `maplespike/quill` | [fix(ci): move the guard prose out of the folded scalar so the gate parses](https://github.com/maplespike/quill/pull/1404) |
-| 2026-11-23 | `maplespike/quill` | [ci(gate): skip the gate job when the workflow_run payload carries no PR](https://github.com/maplespike/quill/pull/1403) |
-| 2026-11-23 | `maplespike/quill` | [ci(gate): skip the gate job for main/prod workflow_run payloads](https://github.com/maplespike/quill/pull/1402) |
-| 2026-11-23 | `maplespike/quill` | [ci(gate): stop waking the merge gate on main/prod pushes](https://github.com/maplespike/quill/pull/1400) |
-| 2026-11-23 | `maplespike/quill` | [fix(ci): build with root pnpm build in the CSP job (turbo dependency order)](https://github.com/maplespike/quill/pull/1399) |
-| 2026-11-23 | `maplespike/quill` | [fix(portal): restore 'unsafe-eval' — the audit says only /api-reference needs it](https://github.com/maplespike/quill/pull/1398) |
-| 2026-11-23 | `maplespike/quill` | [revert(portal): meta CSP broke 83 inline scripts/handlers — restore the working policy](https://github.com/maplespike/quill/pull/1397) |
-| 2026-11-23 | `maplespike/quill` | [feat(portal): hash-based script-src, browser CSP audit, and CI for both](https://github.com/maplespike/quill/pull/1396) |
+| 2026-11-28 | `maplespike/quill` | [chore(pin): api,mcp -> 0f24898b (#1461)](https://github.com/maplespike/quill/pull/1462) |
+| 2026-11-28 | `maplespike/quill` | [feat(metrics): emit auth and billing dashboard series](https://github.com/maplespike/quill/pull/1461) |
+| 2026-11-28 | `maplespike/quill` | [chore(chart): stop rendering old claims during storage cutover (#707)](https://github.com/maplespike/quill/pull/1458) |
+| 2026-11-28 | `maplespike/quill` | [chore(chart): enable storage cutover to local-path/NFS (#707)](https://github.com/maplespike/quill/pull/1457) |
+| 2026-11-27 | `maplespike/quill` | [fix(chart): gate the cutover PVCs and CronJob suspend switches (#1365)](https://github.com/maplespike/quill/pull/1452) |
+| 2026-11-27 | `maplespike/quill` | [fix(ci): CI and chart audit remediation (#1441)](https://github.com/maplespike/quill/pull/1445) |
+| 2026-11-27 | `maplespike/quill` | [fix(database): ignore SQLITE_READONLY during close checkpoint](https://github.com/maplespike/quill/pull/1444) |
+| 2026-11-27 | `reverb256/reverb256` | [ci: pin updated AGENTS policy guard](https://github.com/reverb256/reverb256/pull/13) |
 
 _Auto-updated weekly by GitHub Actions._
 <!--RECENT:END-->
