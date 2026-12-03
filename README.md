@@ -143,30 +143,35 @@ These aren't game reviews. They're reverse-engineering how different consciousne
 
 ## 🤝 Contributions to Open Source
 
-PRs merged into projects I don't own — 28 merged across 8 upstreams:
+<!--CONTRIB:START-->
+**30 merged across 10 upstreams** · **11 open** · 28 closed without merge
 
-| Project | Merged | Notable PRs |
+| Project | Merged | Recent work |
 | --- | --- | --- |
-| [PostHog/code](https://github.com/PostHog/code) | 11 | Configurable default effort level; copy button on code blocks; search bar in skills view; hyphenate wrapped text; scrollbar on hover in diff viewer; hide data-queried dropdown when empty; show full file path in edit view; consistent gray background in light mode; improve inline code rendering; hide error-tracking fingerprint; prevent filepath wrapping |
-| [ancsemi/Haven](https://github.com/ancsemi/Haven) | 5 | Keep a reconnected phone receiving channel messages; make a DM deleted from the pop-out stay deleted; make custom status easy to find; server default theme loads no stylesheet when named without extension; disable CSP upgrade-insecure-requests under FORCE_HTTP |
-| [clawwork-ai/ClawWork](https://github.com/clawwork-ai/ClawWork) | 5 | Unified gateway registry in ui-store; extract SelectionTag component; extract typeof IPC guard checks; extract duplicate mention-tabs array; extract navActiveClass helper |
-| [nixfred/infomarchy](https://github.com/nixfred/infomarchy) | 3 | Let the module strip leave the wallpaper; event-driven refresh on top of poll; recognize Hermes launched via `python -m hermes_cli.main` |
-| [Heroic-Games-Launcher/HeroicGamesLauncher](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher) | 1 | Clear GOG presence when disabling the setting |
-| [OpenGamingCollective/ScopeBuddy](https://github.com/OpenGamingCollective/ScopeBuddy) | 1 | Add xwayland to PATH so nested gamescope spawns Xwayland |
+| [PostHog/code](https://github.com/PostHog/code) | 11 | feat(settings): add configurable default effort level; fix: show full file path in edit tool view; fix: prevent filepath wrapping in diff panel |
+| [ancsemi/Haven](https://github.com/ancsemi/Haven) | 5 | Keep a reconnected phone receiving channel messages (#5875); Make a DM deleted from the pop-out stay deleted (#5848); Make custom status easy to find on desktop |
+| [clawwork-ai/ClawWork](https://github.com/clawwork-ai/ClawWork) | 5 | refactor: extract repeated typeof IPC guard checks in useContextFolders; refactor: add unified gateway registry to ui-store; refactor: extract SelectionTag component from ChatInput |
+| [nixfred/infomarchy](https://github.com/nixfred/infomarchy) | 3 | feat: let the module strip leave the wallpaper; perf: event-driven refresh on top of the poll — watches built from HOME; fix: recognize Hermes launched via python -m hermes_cli.main |
+| [Heroic-Games-Launcher/HeroicGamesLauncher](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher) | 1 | fix: clear GOG presence when disabling the setting |
+| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 1 | catalog: repin openrecall-memory to 0.4.0 (backup/restore/verify/rekey) |
+| [OpenGamingCollective/ScopeBuddy](https://github.com/OpenGamingCollective/ScopeBuddy) | 1 | fix(package): add xwayland to PATH so nested gamescope spawns Xwayland |
 | [cachix/secretspec](https://github.com/cachix/secretspec) | 1 | Support deleting secrets with the SOPS provider |
-| [drinkataco/helm-media-servarr](https://github.com/drinkataco/helm-media-servarr) | 1 | Add `deployment.hostNetwork` + `deployment.dnsPolicy` |
+| [drinkataco/helm-media-servarr](https://github.com/drinkataco/helm-media-servarr) | 1 | feat(base): add deployment.hostNetwork + deployment.dnsPolicy |
+| [peteonrails/voxtype](https://github.com/peteonrails/voxtype) | 1 | fix: exit one-shot commands without running static destructors (#772) |
 
 In flight:
 
 | Project | Open PRs |
 | --- | --- |
-| [omacom/omarchy](https://github.com/omacom/omarchy) | Grow the weather panel; allow TRIM through dm-crypt; refresh the bar clock on wake; tag Vivaldi's window class case-insensitively |
-| [SimonSchubert/omalauncher](https://github.com/SimonSchubert/omalauncher) | Add CONTRIBUTING.md + issue templates; security housekeeping (SECURITY.md, Dependabot, pinned actions) |
-| [peteonrails/voxtype](https://github.com/peteonrails/voxtype) | Exit one-shot commands without running static destructors |
-| [yaredow/omastream](https://github.com/yaredow/omastream) | Support Zen browser for yt-dlp cookie extraction |
-| [PozzettiAndrea/ComfyUI-TRELLIS2](https://github.com/PozzettiAndrea/ComfyUI-TRELLIS2) | Free each stage model after use (TRELLIS2_FREE_MODELS) |
+| [PozzettiAndrea/ComfyUI-TRELLIS2](https://github.com/PozzettiAndrea/ComfyUI-TRELLIS2) | free each stage model after use (TRELLIS2_FREE_MODELS) - the host-RAM ceiling in #150 |
+| [SimonSchubert/omalauncher](https://github.com/SimonSchubert/omalauncher) | Add CONTRIBUTING.md and issue templates; Security housekeeping: SECURITY.md, Dependabot, and the actions pinned to commit SHAs |
+| [omacom/omarchy](https://github.com/omacom/omarchy) | Fix AI crash diagnosis: load omarchy-diagnose-crash skill; Grow the weather panel so long language labels do not overlap °C; Allow TRIM through dm-crypt on encrypted installs; Refresh the bar clock on wake so it does not sit stale after suspend |
 | [omacom/radio.omarchy.org](https://github.com/omacom/radio.omarchy.org) | Add track: Reverb256 - Epoch Reset |
-| [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | Add Quill — Canadian government data server |
+| [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | Add Quill — Canadian government data server 🤖🤖🤖 |
+| [yaredow/omastream](https://github.com/yaredow/omastream) | fix: support Zen browser for yt-dlp cookie extraction |
+
+_Auto-generated weekly by GitHub Actions from the GitHub search API, merged state verified per PR. Excludes `reverb256/*`, `maplespike/*`._
+<!--CONTRIB:END-->
 
 > Full PR history: [github.com/search?q=author%3Areverb256+is%3Apr](https://github.com/search?q=author%3Areverb256+is%3Apr&type=pullrequests).
 

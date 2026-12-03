@@ -1,0 +1,697 @@
+{
+  "generated_at": "2026-12-03T00:13:45Z",
+  "login": "reverb256",
+  "excluded_owners": [
+    "reverb256",
+    "maplespike"
+  ],
+  "totals": {
+    "merged": 30,
+    "open": 11,
+    "closed_unmerged": 28,
+    "upstreams": 10,
+    "issues_open": 4,
+    "issues_closed": 10
+  },
+  "upstreams": [
+    {
+      "repo": "PostHog/code",
+      "merged": 11,
+      "open": 0,
+      "url": "https://github.com/PostHog/code"
+    },
+    {
+      "repo": "ancsemi/Haven",
+      "merged": 5,
+      "open": 0,
+      "url": "https://github.com/ancsemi/Haven"
+    },
+    {
+      "repo": "clawwork-ai/ClawWork",
+      "merged": 5,
+      "open": 0,
+      "url": "https://github.com/clawwork-ai/ClawWork"
+    },
+    {
+      "repo": "nixfred/infomarchy",
+      "merged": 3,
+      "open": 0,
+      "url": "https://github.com/nixfred/infomarchy"
+    },
+    {
+      "repo": "Heroic-Games-Launcher/HeroicGamesLauncher",
+      "merged": 1,
+      "open": 0,
+      "url": "https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher"
+    },
+    {
+      "repo": "NousResearch/hermes-agent",
+      "merged": 1,
+      "open": 0,
+      "url": "https://github.com/NousResearch/hermes-agent"
+    },
+    {
+      "repo": "OpenGamingCollective/ScopeBuddy",
+      "merged": 1,
+      "open": 0,
+      "url": "https://github.com/OpenGamingCollective/ScopeBuddy"
+    },
+    {
+      "repo": "cachix/secretspec",
+      "merged": 1,
+      "open": 0,
+      "url": "https://github.com/cachix/secretspec"
+    },
+    {
+      "repo": "drinkataco/helm-media-servarr",
+      "merged": 1,
+      "open": 0,
+      "url": "https://github.com/drinkataco/helm-media-servarr"
+    },
+    {
+      "repo": "peteonrails/voxtype",
+      "merged": 1,
+      "open": 0,
+      "url": "https://github.com/peteonrails/voxtype"
+    }
+  ],
+  "merged": [
+    {
+      "repo": "NousResearch/hermes-agent",
+      "number": 159248,
+      "title": "catalog: repin openrecall-memory to 0.4.0 (backup/restore/verify/rekey)",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/159248",
+      "created_at": "2026-11-23T15:34:03Z",
+      "merged_at": "2026-11-30T20:34:08Z"
+    },
+    {
+      "repo": "peteonrails/voxtype",
+      "number": 820,
+      "title": "fix: exit one-shot commands without running static destructors (#772)",
+      "url": "https://github.com/peteonrails/voxtype/pull/820",
+      "created_at": "2026-10-04T19:17:43Z",
+      "merged_at": "2026-11-22T18:40:29Z"
+    },
+    {
+      "repo": "ancsemi/Haven",
+      "number": 5877,
+      "title": "Keep a reconnected phone receiving channel messages (#5875)",
+      "url": "https://github.com/ancsemi/Haven/pull/5877",
+      "created_at": "2026-11-09T23:05:34Z",
+      "merged_at": "2026-11-11T15:58:36Z"
+    },
+    {
+      "repo": "nixfred/infomarchy",
+      "number": 50,
+      "title": "feat: let the module strip leave the wallpaper",
+      "url": "https://github.com/nixfred/infomarchy/pull/50",
+      "created_at": "2026-11-09T23:37:47Z",
+      "merged_at": "2026-11-10T12:37:17Z"
+    },
+    {
+      "repo": "cachix/secretspec",
+      "number": 540,
+      "title": "Support deleting secrets with the SOPS provider",
+      "url": "https://github.com/cachix/secretspec/pull/540",
+      "created_at": "2026-11-09T23:52:31Z",
+      "merged_at": "2026-11-10T11:30:28Z"
+    },
+    {
+      "repo": "ancsemi/Haven",
+      "number": 5866,
+      "title": "Make a DM deleted from the pop-out stay deleted (#5848)",
+      "url": "https://github.com/ancsemi/Haven/pull/5866",
+      "created_at": "2026-11-06T19:12:40Z",
+      "merged_at": "2026-11-07T16:47:07Z"
+    },
+    {
+      "repo": "ancsemi/Haven",
+      "number": 5861,
+      "title": "Make custom status easy to find on desktop",
+      "url": "https://github.com/ancsemi/Haven/pull/5861",
+      "created_at": "2026-11-05T03:33:09Z",
+      "merged_at": "2026-11-06T04:50:56Z"
+    },
+    {
+      "repo": "drinkataco/helm-media-servarr",
+      "number": 511,
+      "title": "feat(base): add deployment.hostNetwork + deployment.dnsPolicy",
+      "url": "https://github.com/drinkataco/helm-media-servarr/pull/511",
+      "created_at": "2026-09-16T16:47:19Z",
+      "merged_at": "2026-10-04T20:44:28Z"
+    },
+    {
+      "repo": "ancsemi/Haven",
+      "number": 5692,
+      "title": "[fix] Server default theme loads no stylesheet when named without the file: prefix",
+      "url": "https://github.com/ancsemi/Haven/pull/5692",
+      "created_at": "2026-09-23T20:42:59Z",
+      "merged_at": "2026-09-23T23:29:00Z"
+    },
+    {
+      "repo": "nixfred/infomarchy",
+      "number": 39,
+      "title": "perf: event-driven refresh on top of the poll \u2014 watches built from HOME",
+      "url": "https://github.com/nixfred/infomarchy/pull/39",
+      "created_at": "2026-09-20T21:40:00Z",
+      "merged_at": "2026-09-22T14:02:00Z"
+    },
+    {
+      "repo": "nixfred/infomarchy",
+      "number": 11,
+      "title": "fix: recognize Hermes launched via python -m hermes_cli.main",
+      "url": "https://github.com/nixfred/infomarchy/pull/11",
+      "created_at": "2026-09-08T07:59:11Z",
+      "merged_at": "2026-09-18T04:21:14Z"
+    },
+    {
+      "repo": "OpenGamingCollective/ScopeBuddy",
+      "number": 50,
+      "title": "fix(package): add xwayland to PATH so nested gamescope spawns Xwayland",
+      "url": "https://github.com/OpenGamingCollective/ScopeBuddy/pull/50",
+      "created_at": "2026-08-16T11:34:05Z",
+      "merged_at": "2026-08-18T21:34:08Z"
+    },
+    {
+      "repo": "PostHog/code",
+      "number": 2116,
+      "title": "feat(settings): add configurable default effort level",
+      "url": "https://github.com/PostHog/code/pull/2116",
+      "created_at": "2026-05-08T21:46:32Z",
+      "merged_at": "2026-05-21T02:22:25Z"
+    },
+    {
+      "repo": "PostHog/code",
+      "number": 1599,
+      "title": "fix: show full file path in edit tool view",
+      "url": "https://github.com/PostHog/code/pull/1599",
+      "created_at": "2026-04-09T20:21:43Z",
+      "merged_at": "2026-04-23T23:18:14Z"
+    },
+    {
+      "repo": "PostHog/code",
+      "number": 1680,
+      "title": "fix: prevent filepath wrapping in diff panel",
+      "url": "https://github.com/PostHog/code/pull/1680",
+      "created_at": "2026-04-15T23:43:29Z",
+      "merged_at": "2026-04-20T15:11:18Z"
+    },
+    {
+      "repo": "PostHog/code",
+      "number": 1610,
+      "title": "fix: show scrollbar on hover in diff viewer",
+      "url": "https://github.com/PostHog/code/pull/1610",
+      "created_at": "2026-04-10T22:32:59Z",
+      "merged_at": "2026-04-20T14:44:31Z"
+    },
+    {
+      "repo": "ancsemi/Haven",
+      "number": 5258,
+      "title": "fix: disable CSP upgrade-insecure-requests when FORCE_HTTP=true",
+      "url": "https://github.com/ancsemi/Haven/pull/5258",
+      "created_at": "2026-04-16T06:26:31Z",
+      "merged_at": "2026-04-17T05:11:26Z"
+    },
+    {
+      "repo": "Heroic-Games-Launcher/HeroicGamesLauncher",
+      "number": 5472,
+      "title": "fix: clear GOG presence when disabling the setting",
+      "url": "https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/pull/5472",
+      "created_at": "2026-04-10T03:59:20Z",
+      "merged_at": "2026-04-15T12:42:39Z"
+    },
+    {
+      "repo": "PostHog/code",
+      "number": 1604,
+      "title": "fix: hide data queried dropdown when empty",
+      "url": "https://github.com/PostHog/code/pull/1604",
+      "created_at": "2026-04-10T00:23:09Z",
+      "merged_at": "2026-04-13T21:01:07Z"
+    },
+    {
+      "repo": "clawwork-ai/ClawWork",
+      "number": 362,
+      "title": "refactor: extract repeated typeof IPC guard checks in useContextFolders",
+      "url": "https://github.com/clawwork-ai/ClawWork/pull/362",
+      "created_at": "2026-04-09T06:23:12Z",
+      "merged_at": "2026-04-12T14:24:19Z"
+    },
+    {
+      "repo": "clawwork-ai/ClawWork",
+      "number": 371,
+      "title": "refactor: add unified gateway registry to ui-store",
+      "url": "https://github.com/clawwork-ai/ClawWork/pull/371",
+      "created_at": "2026-04-09T23:19:36Z",
+      "merged_at": "2026-04-10T16:44:11Z"
+    },
+    {
+      "repo": "clawwork-ai/ClawWork",
+      "number": 364,
+      "title": "refactor: extract SelectionTag component from ChatInput",
+      "url": "https://github.com/clawwork-ai/ClawWork/pull/364",
+      "created_at": "2026-04-09T06:29:32Z",
+      "merged_at": "2026-04-10T02:20:41Z"
+    },
+    {
+      "repo": "clawwork-ai/ClawWork",
+      "number": 361,
+      "title": "refactor: extract duplicate mention tabs array in ChatInput",
+      "url": "https://github.com/clawwork-ai/ClawWork/pull/361",
+      "created_at": "2026-04-09T04:22:53Z",
+      "merged_at": "2026-04-10T02:08:55Z"
+    },
+    {
+      "repo": "PostHog/code",
+      "number": 1578,
+      "title": "fix: hide error tracking fingerprint from signal reports",
+      "url": "https://github.com/PostHog/code/pull/1578",
+      "created_at": "2026-04-09T03:44:10Z",
+      "merged_at": "2026-04-09T21:05:01Z"
+    },
+    {
+      "repo": "PostHog/code",
+      "number": 1579,
+      "title": "fix: improve inline code rendering in signal details",
+      "url": "https://github.com/PostHog/code/pull/1579",
+      "created_at": "2026-04-09T04:00:05Z",
+      "merged_at": "2026-04-09T21:04:56Z"
+    },
+    {
+      "repo": "PostHog/code",
+      "number": 1597,
+      "title": "fix: hyphenate wrapped text in agent thinking output",
+      "url": "https://github.com/PostHog/code/pull/1597",
+      "created_at": "2026-04-09T20:05:57Z",
+      "merged_at": "2026-04-09T21:04:45Z"
+    },
+    {
+      "repo": "PostHog/code",
+      "number": 1598,
+      "title": "feat: add copy button to code blocks in agent output",
+      "url": "https://github.com/PostHog/code/pull/1598",
+      "created_at": "2026-04-09T20:07:57Z",
+      "merged_at": "2026-04-09T20:56:05Z"
+    },
+    {
+      "repo": "PostHog/code",
+      "number": 1581,
+      "title": "fix: use consistent gray background for ActionSelector in light mode",
+      "url": "https://github.com/PostHog/code/pull/1581",
+      "created_at": "2026-04-09T06:31:56Z",
+      "merged_at": "2026-04-09T15:07:18Z"
+    },
+    {
+      "repo": "PostHog/code",
+      "number": 1582,
+      "title": "feat: add search bar to skills view",
+      "url": "https://github.com/PostHog/code/pull/1582",
+      "created_at": "2026-04-09T06:35:29Z",
+      "merged_at": "2026-04-09T15:01:56Z"
+    },
+    {
+      "repo": "clawwork-ai/ClawWork",
+      "number": 355,
+      "title": "refactor: extract navActiveClass helper to deduplicate LeftNav styles",
+      "url": "https://github.com/clawwork-ai/ClawWork/pull/355",
+      "created_at": "2026-04-09T03:38:48Z",
+      "merged_at": "2026-04-09T06:09:12Z"
+    }
+  ],
+  "open": [
+    {
+      "repo": "PozzettiAndrea/ComfyUI-TRELLIS2",
+      "number": 151,
+      "title": "free each stage model after use (TRELLIS2_FREE_MODELS) - the host-RAM ceiling in #150",
+      "url": "https://github.com/PozzettiAndrea/ComfyUI-TRELLIS2/pull/151",
+      "created_at": "2026-10-03T12:16:01Z"
+    },
+    {
+      "repo": "SimonSchubert/omalauncher",
+      "number": 332,
+      "title": "Add CONTRIBUTING.md and issue templates",
+      "url": "https://github.com/SimonSchubert/omalauncher/pull/332",
+      "created_at": "2026-11-21T19:04:23Z"
+    },
+    {
+      "repo": "SimonSchubert/omalauncher",
+      "number": 331,
+      "title": "Security housekeeping: SECURITY.md, Dependabot, and the actions pinned to commit SHAs",
+      "url": "https://github.com/SimonSchubert/omalauncher/pull/331",
+      "created_at": "2026-11-21T19:04:23Z"
+    },
+    {
+      "repo": "omacom/omarchy",
+      "number": 20828,
+      "title": "Fix AI crash diagnosis: load omarchy-diagnose-crash skill",
+      "url": "https://github.com/omacom/omarchy/pull/20828",
+      "created_at": "2026-11-29T21:53:43Z"
+    },
+    {
+      "repo": "omacom/omarchy",
+      "number": 17633,
+      "title": "Grow the weather panel so long language labels do not overlap \u00b0C",
+      "url": "https://github.com/omacom/omarchy/pull/17633",
+      "created_at": "2026-11-05T03:17:51Z"
+    },
+    {
+      "repo": "omacom/omarchy",
+      "number": 13055,
+      "title": "Allow TRIM through dm-crypt on encrypted installs",
+      "url": "https://github.com/omacom/omarchy/pull/13055",
+      "created_at": "2026-09-23T19:33:28Z"
+    },
+    {
+      "repo": "omacom/omarchy",
+      "number": 9509,
+      "title": "Refresh the bar clock on wake so it does not sit stale after suspend",
+      "url": "https://github.com/omacom/omarchy/pull/9509",
+      "created_at": "2026-08-31T23:36:59Z"
+    },
+    {
+      "repo": "omacom/omarchy",
+      "number": 9279,
+      "title": "Tag Vivaldi's window class case-insensitively in browser.lua",
+      "url": "https://github.com/omacom/omarchy/pull/9279",
+      "created_at": "2026-08-31T00:50:57Z"
+    },
+    {
+      "repo": "omacom/radio.omarchy.org",
+      "number": 76,
+      "title": "Add track: Reverb256 - Epoch Reset",
+      "url": "https://github.com/omacom/radio.omarchy.org/pull/76",
+      "created_at": "2026-11-09T20:01:39Z"
+    },
+    {
+      "repo": "punkpeye/awesome-mcp-servers",
+      "number": 14632,
+      "title": "Add Quill \u2014 Canadian government data server \ud83e\udd16\ud83e\udd16\ud83e\udd16",
+      "url": "https://github.com/punkpeye/awesome-mcp-servers/pull/14632",
+      "created_at": "2026-09-18T01:08:37Z"
+    },
+    {
+      "repo": "yaredow/omastream",
+      "number": 1,
+      "title": "fix: support Zen browser for yt-dlp cookie extraction",
+      "url": "https://github.com/yaredow/omastream/pull/1",
+      "created_at": "2026-08-24T13:26:45Z"
+    }
+  ],
+  "closed_unmerged": [
+    {
+      "repo": "ItzCrazyKns/Vane",
+      "number": 1118,
+      "title": "fix: consolidate search pipeline robustness fixes",
+      "url": "https://github.com/ItzCrazyKns/Vane/pull/1118",
+      "created_at": "2026-04-21T10:31:09Z"
+    },
+    {
+      "repo": "LibreChat-AI/LibreChat",
+      "number": 12685,
+      "title": "fix: allow empty client_secret for MCP OAuth configuration",
+      "url": "https://github.com/LibreChat-AI/LibreChat/pull/12685",
+      "created_at": "2026-04-16T06:35:46Z"
+    },
+    {
+      "repo": "NousResearch/hermes-agent",
+      "number": 159234,
+      "title": "catalog: add OpenRecall zero-knowledge memory provider",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/159234",
+      "created_at": "2026-11-23T14:28:22Z"
+    },
+    {
+      "repo": "PostHog/code",
+      "number": 1723,
+      "title": "fix: prevent token usage reset to 0 during /compact command",
+      "url": "https://github.com/PostHog/code/pull/1723",
+      "created_at": "2026-04-17T18:23:53Z"
+    },
+    {
+      "repo": "PostHog/code",
+      "number": 1685,
+      "title": "fix: wire up close button on Skills detail pane",
+      "url": "https://github.com/PostHog/code/pull/1685",
+      "created_at": "2026-04-16T05:15:35Z"
+    },
+    {
+      "repo": "PostHog/code",
+      "number": 1682,
+      "title": "fix: align icons and fix text overflow in chat messages",
+      "url": "https://github.com/PostHog/code/pull/1682",
+      "created_at": "2026-04-15T23:43:40Z"
+    },
+    {
+      "repo": "PostHog/code",
+      "number": 1681,
+      "title": "fix: preserve manual task rename from auto-generated title",
+      "url": "https://github.com/PostHog/code/pull/1681",
+      "created_at": "2026-04-15T23:43:34Z"
+    },
+    {
+      "repo": "PostHog/code",
+      "number": 1603,
+      "title": "feat: middle-truncate long file paths in diff panel",
+      "url": "https://github.com/PostHog/code/pull/1603",
+      "created_at": "2026-04-09T23:00:33Z"
+    },
+    {
+      "repo": "WordPress/performance",
+      "number": 2443,
+      "title": "Add explanation notice for modern image format settings",
+      "url": "https://github.com/WordPress/performance/pull/2443",
+      "created_at": "2026-04-08T16:08:18Z"
+    },
+    {
+      "repo": "ancsemi/Haven",
+      "number": 5860,
+      "title": "Fix scroll snap-back after older messages load",
+      "url": "https://github.com/ancsemi/Haven/pull/5860",
+      "created_at": "2026-11-05T02:52:52Z"
+    },
+    {
+      "repo": "basecamp/kamal",
+      "number": 1822,
+      "title": "Add value equality to Proxy::Run to fix false conflict errors",
+      "url": "https://github.com/basecamp/kamal/pull/1822",
+      "created_at": "2026-04-10T08:48:49Z"
+    },
+    {
+      "repo": "clawwork-ai/ClawWork",
+      "number": 360,
+      "title": "fix: add .catch() handlers on data-loading IPC calls",
+      "url": "https://github.com/clawwork-ai/ClawWork/pull/360",
+      "created_at": "2026-04-09T04:21:18Z"
+    },
+    {
+      "repo": "clawwork-ai/ClawWork",
+      "number": 359,
+      "title": "fix: remove ref object from useEffect dependency array",
+      "url": "https://github.com/clawwork-ai/ClawWork/pull/359",
+      "created_at": "2026-04-09T04:18:45Z"
+    },
+    {
+      "repo": "clawwork-ai/ClawWork",
+      "number": 358,
+      "title": "refactor: remove unnecessary useMemo on trivial operations",
+      "url": "https://github.com/clawwork-ai/ClawWork/pull/358",
+      "created_at": "2026-04-09T04:17:07Z"
+    },
+    {
+      "repo": "clawwork-ai/ClawWork",
+      "number": 354,
+      "title": "fix: replace empty catch in useUpdateCheck with console.error",
+      "url": "https://github.com/clawwork-ai/ClawWork/pull/354",
+      "created_at": "2026-04-09T03:27:51Z"
+    },
+    {
+      "repo": "hyperlane-xyz/hyperlane-monorepo",
+      "number": 8538,
+      "title": "fix(rebalancer): set from address for eth_estimateGas calls",
+      "url": "https://github.com/hyperlane-xyz/hyperlane-monorepo/pull/8538",
+      "created_at": "2026-04-08T05:22:16Z"
+    },
+    {
+      "repo": "kroxylicious/kroxylicious",
+      "number": 3637,
+      "title": "fix: resolve MathAbsoluteNegative ErrorProne warnings",
+      "url": "https://github.com/kroxylicious/kroxylicious/pull/3637",
+      "created_at": "2026-04-08T07:55:02Z"
+    },
+    {
+      "repo": "noctalia-dev/noctalia",
+      "number": 2443,
+      "title": "feat(brightness): add niri SDR brightness support",
+      "url": "https://github.com/noctalia-dev/noctalia/pull/2443",
+      "created_at": "2026-04-11T20:14:12Z"
+    },
+    {
+      "repo": "omacom/omarchy",
+      "number": 9520,
+      "title": "Wait for apps to flush state before powering off or rebooting",
+      "url": "https://github.com/omacom/omarchy/pull/9520",
+      "created_at": "2026-09-01T00:54:08Z"
+    },
+    {
+      "repo": "peteonrails/voxtype",
+      "number": 821,
+      "title": "chore(deps): bump async-trait to 0.1.92 (fix clippy::double_must_use on stable 1.99)",
+      "url": "https://github.com/peteonrails/voxtype/pull/821",
+      "created_at": "2026-10-04T19:45:56Z"
+    },
+    {
+      "repo": "stabilitydao/inception-contracts",
+      "number": 26,
+      "title": "feat: ProfitHolder contract with SDIV burn mechanism",
+      "url": "https://github.com/stabilitydao/inception-contracts/pull/26",
+      "created_at": "2026-04-08T06:38:00Z"
+    },
+    {
+      "repo": "thisisgm/flea",
+      "number": 439,
+      "title": "Continue grid Left and Right onto the next row",
+      "url": "https://github.com/thisisgm/flea/pull/439",
+      "created_at": "2026-11-09T23:54:20Z"
+    },
+    {
+      "repo": "thisisgm/flea",
+      "number": 135,
+      "title": "fix: explicitly release flock lock before closing fd",
+      "url": "https://github.com/thisisgm/flea/pull/135",
+      "created_at": "2026-09-13T00:50:55Z"
+    },
+    {
+      "repo": "tursodatabase/turso",
+      "number": 6423,
+      "title": "fix: preserve LIMIT in compound SELECT used as IN subquery",
+      "url": "https://github.com/tursodatabase/turso/pull/6423",
+      "created_at": "2026-04-16T02:17:32Z"
+    },
+    {
+      "repo": "tursodatabase/turso",
+      "number": 6346,
+      "title": "fix: guard FK counter reconciliation with REPLACE conflict check",
+      "url": "https://github.com/tursodatabase/turso/pull/6346",
+      "created_at": "2026-04-10T06:52:26Z"
+    },
+    {
+      "repo": "tursodatabase/turso",
+      "number": 6345,
+      "title": "sim: add SAVEPOINT generation and shadow model support",
+      "url": "https://github.com/tursodatabase/turso/pull/6345",
+      "created_at": "2026-04-10T06:31:02Z"
+    },
+    {
+      "repo": "twentyhq/twenty",
+      "number": 19594,
+      "title": "fix: avoid reporting recoverable SSE token expiry to Sentry",
+      "url": "https://github.com/twentyhq/twenty/pull/19594",
+      "created_at": "2026-04-12T00:20:58Z"
+    },
+    {
+      "repo": "wasp-lang/wasp",
+      "number": 4065,
+      "title": "fix(deploy): pass workspace filter to Railway project listing",
+      "url": "https://github.com/wasp-lang/wasp/pull/4065",
+      "created_at": "2026-04-16T06:35:19Z"
+    }
+  ],
+  "issues": [
+    {
+      "repo": "Twigpine/openrecall",
+      "number": 39,
+      "title": "Publish 0.3.0 to npm with OPENRECALL_PASSPHRASE_FILE support",
+      "url": "https://github.com/Twigpine/openrecall/issues/39",
+      "created_at": "2026-11-28T05:39:27Z"
+    },
+    {
+      "repo": "avillagran/ohm-launcher",
+      "number": 1,
+      "title": "0.0.6: omarchy:// pairing deep link opens MainActivity but never completes the link handshake",
+      "url": "https://github.com/avillagran/ohm-launcher/issues/1",
+      "created_at": "2026-11-09T07:46:42Z"
+    },
+    {
+      "repo": "PozzettiAndrea/ComfyUI-TRELLIS2",
+      "number": 150,
+      "title": "_unload_model never frees a stage model: textured runs accumulate ~11 GiB of host RAM (proposes a gated fix)",
+      "url": "https://github.com/PozzettiAndrea/ComfyUI-TRELLIS2/issues/150",
+      "created_at": "2026-10-03T12:15:37Z"
+    },
+    {
+      "repo": "Twigpine/node",
+      "number": 461,
+      "title": "repo list returns only public repos \u2014 owner cannot enumerate own private repos (node v0.7.1)",
+      "url": "https://github.com/Twigpine/node/issues/461",
+      "created_at": "2026-09-20T00:45:50Z"
+    },
+    {
+      "repo": "drinkataco/helm-media-servarr",
+      "number": 510,
+      "title": "[Feature]: deployment.hostNetwork + deployment.dnsPolicy for host-network apps (e.g. jellyfin DLNA)",
+      "url": "https://github.com/drinkataco/helm-media-servarr/issues/510",
+      "created_at": "2026-09-16T16:47:17Z"
+    },
+    {
+      "repo": "omacom/omarchy-plugin-marketplace",
+      "number": 5545,
+      "title": "[Plugin]: Omarchy Miners",
+      "url": "https://github.com/omacom/omarchy-plugin-marketplace/issues/5545",
+      "created_at": "2026-09-07T23:59:59Z"
+    },
+    {
+      "repo": "omacom/omarchy-plugin-marketplace",
+      "number": 5544,
+      "title": "[Plugin]: Omarchy Adapter",
+      "url": "https://github.com/omacom/omarchy-plugin-marketplace/issues/5544",
+      "created_at": "2026-09-07T23:59:48Z"
+    },
+    {
+      "repo": "omacom/omarchy-plugin-marketplace",
+      "number": 5543,
+      "title": "[Plugin]: Infomarchy",
+      "url": "https://github.com/omacom/omarchy-plugin-marketplace/issues/5543",
+      "created_at": "2026-09-07T23:59:29Z"
+    },
+    {
+      "repo": "omacom/omarchy-plugin-marketplace",
+      "number": 5456,
+      "title": "[Plugin]: Omarchy Miners",
+      "url": "https://github.com/omacom/omarchy-plugin-marketplace/issues/5456",
+      "created_at": "2026-09-07T16:16:27Z"
+    },
+    {
+      "repo": "omacom/omarchy-plugin-marketplace",
+      "number": 5355,
+      "title": "[Plugin]: Omarchy Adapter",
+      "url": "https://github.com/omacom/omarchy-plugin-marketplace/issues/5355",
+      "created_at": "2026-09-06T23:15:05Z"
+    },
+    {
+      "repo": "NousResearch/hermes-agent",
+      "number": 60197,
+      "title": "[Bug] RuntimeError: Event loop is closed during /exit (MCPServerTask.shutdown)",
+      "url": "https://github.com/NousResearch/hermes-agent/issues/60197",
+      "created_at": "2026-07-07T11:37:32Z"
+    },
+    {
+      "repo": "NousResearch/hermes-agent",
+      "number": 30662,
+      "title": "Hermes function calling fails with mistral-large-3-675b-instruct-2512 due to schema mismatch",
+      "url": "https://github.com/NousResearch/hermes-agent/issues/30662",
+      "created_at": "2026-05-23T00:03:09Z"
+    },
+    {
+      "repo": "tursodatabase/turso",
+      "number": 6344,
+      "title": "Compound SELECT LIMIT ignored when used as WHERE IN subquery",
+      "url": "https://github.com/tursodatabase/turso/issues/6344",
+      "created_at": "2026-04-10T05:46:50Z"
+    },
+    {
+      "repo": "akash-network/community",
+      "number": 1249,
+      "title": "[Provider Audit]: reverb256.ca",
+      "url": "https://github.com/akash-network/community/issues/1249",
+      "created_at": "2026-03-21T05:02:09Z"
+    }
+  ]
+}

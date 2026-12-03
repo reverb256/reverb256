@@ -2,7 +2,8 @@ name: Update stats SVG
 
 on:
   schedule:
-    - cron: "0 7 * * 1"  # weekly Monday 07:00 UTC
+    # 08:30, after update-contributions (08:00) refreshes assets/contributions.json
+    - cron: "30 8 * * 1"  # weekly Monday 08:30 UTC
   workflow_dispatch:
 
 permissions:
