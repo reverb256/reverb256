@@ -144,7 +144,7 @@ These aren't game reviews. They're reverse-engineering how different consciousne
 ## 🤝 Contributions to Open Source
 
 <!--CONTRIB:START-->
-**30 merged across 10 upstreams** · **11 open** · 28 closed without merge
+**30 merged across 10 upstreams** · **12 open** · 28 closed without merge
 
 | Project | Merged | Recent work |
 | --- | --- | --- |
@@ -165,7 +165,7 @@ In flight:
 | --- | --- |
 | [PozzettiAndrea/ComfyUI-TRELLIS2](https://github.com/PozzettiAndrea/ComfyUI-TRELLIS2) | free each stage model after use (TRELLIS2_FREE_MODELS) - the host-RAM ceiling in #150 |
 | [SimonSchubert/omalauncher](https://github.com/SimonSchubert/omalauncher) | Add CONTRIBUTING.md and issue templates; Security housekeeping: SECURITY.md, Dependabot, and the actions pinned to commit SHAs |
-| [omacom/omarchy](https://github.com/omacom/omarchy) | Fix AI crash diagnosis: load omarchy-diagnose-crash skill; Grow the weather panel so long language labels do not overlap °C; Allow TRIM through dm-crypt on encrypted installs; Refresh the bar clock on wake so it does not sit stale after suspend |
+| [omacom/omarchy](https://github.com/omacom/omarchy) | docs: add BIOS/MBR Limine verify and rollback path; Fix AI crash diagnosis: load omarchy-diagnose-crash skill; Grow the weather panel so long language labels do not overlap °C; Allow TRIM through dm-crypt on encrypted installs |
 | [omacom/radio.omarchy.org](https://github.com/omacom/radio.omarchy.org) | Add track: Reverb256 - Epoch Reset |
 | [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | Add Quill — Canadian government data server 🤖🤖🤖 |
 | [yaredow/omastream](https://github.com/yaredow/omastream) | fix: support Zen browser for yt-dlp cookie extraction |

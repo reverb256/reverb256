@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T21:23:19Z",
+  "generated_at": "2026-12-15T04:28:04Z",
   "login": "reverb256",
   "excluded_owners": [
     "reverb256",
@@ -7,11 +7,11 @@
   ],
   "totals": {
     "merged": 30,
-    "open": 11,
+    "open": 12,
     "closed_unmerged": 28,
     "upstreams": 10,
     "issues_open": 4,
-    "issues_closed": 10
+    "issues_closed": 11
   },
   "upstreams": [
     {
@@ -341,6 +341,13 @@
     },
     {
       "repo": "omacom/omarchy",
+      "number": 22651,
+      "title": "docs: add BIOS/MBR Limine verify and rollback path",
+      "url": "https://github.com/omacom/omarchy/pull/22651",
+      "created_at": "2026-12-09T21:48:49Z"
+    },
+    {
+      "repo": "omacom/omarchy",
       "number": 20828,
       "title": "Fix AI crash diagnosis: load omarchy-diagnose-crash skill",
       "url": "https://github.com/omacom/omarchy/pull/20828",
@@ -595,6 +602,13 @@
     }
   ],
   "issues": [
+    {
+      "repo": "omacom/omarchy",
+      "number": 22835,
+      "title": "boot-switch: give BIOS-only machines a usable refusal instead of a dead end",
+      "url": "https://github.com/omacom/omarchy/issues/22835",
+      "created_at": "2026-12-11T08:09:00Z"
+    },
     {
       "repo": "Twigpine/openrecall",
       "number": 39,
