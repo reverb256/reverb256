@@ -2,7 +2,7 @@
 
 # Jeremy Kroeker (Reverb256)
 
-**Winnipeg builder. Essays, AI music, and machines I own. Scope is mine; the agents execute.**
+Winnipeg builder. Essays, AI music, and machines I own. Scope is mine; the agents execute.
 
 [![Hire me](https://img.shields.io/badge/Hire_me-reverb256.dev%2Foffer-0e75b6?style=for-the-badge)](https://reverb256.dev/offer)
 [![Essays](https://img.shields.io/badge/Essays-reverb256.ca-7AA2F7?style=for-the-badge)](https://reverb256.ca)
@@ -15,7 +15,7 @@
 
 ## Now
 
-- **Paid tech work, clients first:** websites, rescue work, and private AI help that augments employees instead of replacing them. Offer and prices: [reverb256.dev/offer](https://reverb256.dev/offer). Email: hey@reverb256.ca
+- **Paid tech work, clients first:** websites, rescue work, and private AI help that augments employees instead of replacing them. Offer and prices: [reverb256.dev/offer](https://reverb256.dev/offer). Email: [hey@reverb256.ca](mailto:hey@reverb256.ca)
 - **MapleSpike:** citizen-led accountability tech, English and French. [Quill](https://quill.maplespike.ca) is a Canadian public-data API and MCP server: 207 modules, 186 MCP tools, 13 jurisdictions (verified live 2026-12-17).
 - **Omarchy everything:** a self-hosted fleet on Arch-based Omarchy, k3s, local inference, and MCP orchestration, built generalized and self-hostable first, with hosted ease as the revenue path. Design and prototype work is labelled as such; nothing unbuilt is for sale.
 - **Writing and music:** essays at [reverb256.ca](https://reverb256.ca), radio at [radio.reverb256.ca](https://radio.reverb256.ca).
@@ -97,7 +97,7 @@ _Auto-updated weekly by GitHub Actions._
 - Hire me: [reverb256.dev/offer](https://reverb256.dev/offer)
 - Essays and music: [reverb256.ca](https://reverb256.ca)
 - MapleSpike: [quill.maplespike.ca](https://quill.maplespike.ca)
-- Email: hey@reverb256.ca
+- Email: [hey@reverb256.ca](mailto:hey@reverb256.ca)
 - Location: Winnipeg, Manitoba, Canada
 
 <div align="center">

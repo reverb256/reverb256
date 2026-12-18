@@ -1,7 +1,8 @@
-"""Contract tests for the profile README.
+"""Contract tests for the profile README, uplifted 2026-12-18.
 
-These are static assertions: they run in CI without a cluster or network access.
-They guard the invariants we care about so a bad edit fails before merge.
+Static assertions only: no network, no cluster. These guard the hire-me
+front door, the verified Quill counts, and the honesty rules so a stale
+edit fails in CI before merge.
 """
 from pathlib import Path
 
@@ -20,51 +21,67 @@ def test_readme_exists_and_nonempty():
 def test_required_sections_present():
     text = _text()
     for heading in [
-        "## 📊 GitHub Stats",
-        "## 🚀 Now",
-        "## 🛠 Featured Projects",
-        "## 🧬 Tech Stack",
-        "## 📖 The Real Story",
-        "## 🗓 Journey",
-        "## 🧠 Consciousness Exploration Archive",
-        "## 🤝 Contributions to Open Source",
-        "## 🔄 Recently Merged",
-        "## 📫 Connect",
+        "# Jeremy Kroeker (Reverb256)",
+        "## Now",
+        "## Featured",
+        "## The real story",
+        "## Contributions to open source",
+        "## Recently merged",
+        "## Connect",
     ]:
         assert heading in text, f"missing section: {heading}"
 
 
-def test_no_paywalled_trophy_card():
+def test_hire_me_front_door_present():
     text = _text()
-    assert "github-profile-trophy" not in text
-    # The trophy service renders "402 Payment Required" when its card is
-    # paywalled. Match that phrase, not a bare "402": profile READMEs
-    # legitimately link PR numbers that contain the digits (e.g. /pull/1402).
-    assert "402 Payment Required" not in text
+    assert "https://reverb256.dev/offer" in text
+    assert "hey@reverb256.ca" in text
+    assert "Winnipeg, Manitoba" in text
+    assert "augments employees instead of replacing them" in text
 
 
-def test_no_nix_claims_in_stack():
-    # Fleet is Omarchy-only; Nix/NixOS must not appear in the active stack line.
+def test_quill_counts_are_the_verified_ones():
     text = _text()
-    stack_line = next((l for l in text.splitlines() if l.startswith("**Languages:**")), "")
-    assert "Nix" not in stack_line, "Nix leaked back into Languages line"
-    infra_line = next((l for l in text.splitlines() if l.startswith("**Infra:**")), "")
-    assert "NixOS" not in infra_line
+    assert "207 modules" in text
+    assert "186 MCP tools" in text
+    assert "13 jurisdictions" in text
+    assert "217" not in text
+    assert "mcp-canada" not in text
 
 
-def test_recent_markers_present():
+def test_no_stale_or_third_party_badges():
     text = _text()
-    assert "<!--RECENT:START-->" in text
-    assert "<!--RECENT:END-->" in text
+    for bad in [
+        "github-profile-trophy",
+        "402 Payment Required",
+        "komarev.com",
+        "demolab.com",
+        "all 50 public repositories",
+    ]:
+        assert bad not in text, f"stale claim found: {bad}"
 
 
-def test_featured_projects_table_has_rows():
+def test_no_em_dashes():
+    assert "\u2014" not in _text()
+
+
+def test_auto_generated_markers_present():
     text = _text()
-    # at least 5 data rows in the featured projects table
+    for marker in [
+        "<!--CONTRIB:START-->",
+        "<!--CONTRIB:END-->",
+        "<!--RECENT:START-->",
+        "<!--RECENT:END-->",
+    ]:
+        assert marker in text, f"missing marker: {marker}"
+
+
+def test_featured_table_has_rows():
+    text = _text()
     in_table = False
     rows = 0
     for line in text.splitlines():
-        if line.startswith("| Project | Language |"):
+        if line.startswith("| Project | What it is |"):
             in_table = True
             continue
         if in_table:
