@@ -21,6 +21,7 @@ elif args[:2] == ["api", "repos/%s/commits/abc/check-runs?per_page=100" % os.env
     if s.get("checks_error"): raise SystemExit("check read failed")
     print(json.dumps(s["checks"] if "--jq" in args else {"check_runs": s["checks"]}))
 elif args[:2] == ["pr", "merge"]: raise SystemExit(s.get("merge_rc", 0))
+elif args[:2] == ["pr", "edit"]: raise SystemExit(0)
 else: raise SystemExit("unexpected gh call: %r" % args)
 '''
 
@@ -63,7 +64,8 @@ def merged(calls): return any(c[:2] == ["pr", "merge"] for c in calls)
 def test_green_labelled_pr_merges(tmp_path):
     result, calls = run_gate(tmp_path)
     assert result.returncode == 0, result.stderr
-    assert calls[-1] == ["pr", "merge", "6", "--repo", REPO, "--squash", "--delete-branch"]
+    assert calls[-1] == ["pr", "merge", "6", "--repo", REPO, "--squash", "--delete-branch",
+                         "--match-head-commit", "abc"]
 
 
 @pytest.mark.parametrize("scenario", [
@@ -113,3 +115,30 @@ def test_workflow_delegates_logic_to_script():
     assert "types: [labeled, synchronize, reopened, ready_for_review]" in text
     assert "contents: write" in text and "checks: read" in text
     assert "run: bash scripts/merge-when-green.sh" in text
+
+
+def test_failed_required_check_removes_label(tmp_path):
+    result, calls = run_gate(tmp_path, {"pr": pr(), "checks": checks(lint={"conclusion": "failure"})})
+    assert result.returncode == 0, result.stderr
+    assert not merged(calls)
+    assert ["pr", "edit", "6", "--repo", REPO, "--remove-label", "ready-to-merge"] in calls
+
+
+def test_cancelled_duplicate_check_does_not_block_green_latest(tmp_path):
+    scenario = {"pr": pr(), "checks": checks() + [
+        {"name": "pytest", "id": 2, "status": "completed", "conclusion": "cancelled"}]}
+    result, calls = run_gate(tmp_path, scenario)
+    assert result.returncode == 0, result.stderr
+    assert merged(calls)
+
+
+def test_workflow_run_requires_same_repo_head():
+    text = WORKFLOW.read_text()
+    assert "github.event.pull_request.head.repo.full_name == github.repository" in text
+    assert "github.event.workflow_run.head_repository.full_name == github.repository" in text
+
+
+def test_script_removes_label_on_failure():
+    script = SCRIPT.read_text()
+    assert "--remove-label ready-to-merge" in script
+    assert "--match-head-commit" in script

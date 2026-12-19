@@ -24,14 +24,16 @@ labelled=$(jq -r 'any(.labels[]?; .name == "ready-to-merge")' <<<"$meta")
 
 checks=$(gh api "repos/$GH_REPO/commits/$head_sha/check-runs?per_page=100" --jq .check_runs)
 for required in pytest lint lychee; do
-  row=$(jq -c --arg name "$required" '[.[] | select(.name == $name)] | sort_by(.id) | last // empty' <<<"$checks")
+  row=$(jq -c --arg name "$required" '[.[] | select(.name == $name and .conclusion != "cancelled")] | sort_by(.id) | last // empty' <<<"$checks")
   [[ -n "$row" ]] || { echo "::notice::PR #$pr_number is missing required check $required."; exit 0; }
   [[ $(jq -r .status <<<"$row") == completed ]] || { echo "::notice::PR #$pr_number check $required is pending."; exit 0; }
   conclusion=$(jq -r '.conclusion // ""' <<<"$row")
   case "$conclusion" in
     success|skipped|neutral) ;;
-    *) echo "::notice::PR #$pr_number check $required concluded $conclusion."; exit 0 ;;
+    *) echo "::notice::PR #$pr_number check $required concluded $conclusion; removing ready-to-merge label."
+       gh pr edit "$pr_number" --repo "$GH_REPO" --remove-label ready-to-merge || true
+       exit 0 ;;
   esac
 done
 echo "::notice::All required checks are green for PR #$pr_number at $head_sha; merging."
-gh pr merge "$pr_number" --repo "$GH_REPO" --squash --delete-branch
+gh pr merge "$pr_number" --repo "$GH_REPO" --squash --delete-branch --match-head-commit "$head_sha"
