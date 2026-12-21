@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-15T04:28:04Z",
+  "generated_at": "2026-12-21T17:33:34Z",
   "login": "reverb256",
   "excluded_owners": [
     "reverb256",
     "maplespike"
   ],
   "totals": {
-    "merged": 30,
-    "open": 12,
+    "merged": 33,
+    "open": 15,
     "closed_unmerged": 28,
-    "upstreams": 10,
+    "upstreams": 11,
     "issues_open": 4,
     "issues_closed": 11
   },
@@ -31,6 +31,12 @@
       "merged": 5,
       "open": 0,
       "url": "https://github.com/clawwork-ai/ClawWork"
+    },
+    {
+      "repo": "MyOwnDataCenter/Server",
+      "merged": 3,
+      "open": 1,
+      "url": "https://github.com/MyOwnDataCenter/Server"
     },
     {
       "repo": "nixfred/infomarchy",
@@ -76,6 +82,30 @@
     }
   ],
   "merged": [
+    {
+      "repo": "MyOwnDataCenter/Server",
+      "number": 1410,
+      "title": "Add a read-only Kubernetes (k3s) tab to this server",
+      "url": "https://github.com/MyOwnDataCenter/Server/pull/1410",
+      "created_at": "2026-12-16T17:21:41Z",
+      "merged_at": "2026-12-19T23:54:20Z"
+    },
+    {
+      "repo": "MyOwnDataCenter/Server",
+      "number": 1411,
+      "title": "Firewall reach undo: finish #1338 fixes",
+      "url": "https://github.com/MyOwnDataCenter/Server/pull/1411",
+      "created_at": "2026-12-16T18:33:38Z",
+      "merged_at": "2026-12-19T23:35:25Z"
+    },
+    {
+      "repo": "MyOwnDataCenter/Server",
+      "number": 1412,
+      "title": "Expected-full disks: stop the alert, with a Storage control (#1366)",
+      "url": "https://github.com/MyOwnDataCenter/Server/pull/1412",
+      "created_at": "2026-12-16T18:44:01Z",
+      "merged_at": "2026-12-17T01:44:47Z"
+    },
     {
       "repo": "NousResearch/hermes-agent",
       "number": 159248,
@@ -318,6 +348,27 @@
     }
   ],
   "open": [
+    {
+      "repo": "MyOwnDataCenter/Modc-app-store",
+      "number": 8,
+      "title": "Document the modc command alongside the Server CLI rename",
+      "url": "https://github.com/MyOwnDataCenter/Modc-app-store/pull/8",
+      "created_at": "2026-12-16T19:06:29Z"
+    },
+    {
+      "repo": "MyOwnDataCenter/Server",
+      "number": 1413,
+      "title": "Rename the CLI to modc and keep omarchy-server as a thin alias",
+      "url": "https://github.com/MyOwnDataCenter/Server/pull/1413",
+      "created_at": "2026-12-16T19:03:55Z"
+    },
+    {
+      "repo": "MyOwnDataCenter/app-store",
+      "number": 30,
+      "title": "Document the modc command alongside the Server CLI rename",
+      "url": "https://github.com/MyOwnDataCenter/app-store/pull/30",
+      "created_at": "2026-12-16T19:06:27Z"
+    },
     {
       "repo": "PozzettiAndrea/ComfyUI-TRELLIS2",
       "number": 151,

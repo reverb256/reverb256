@@ -44,14 +44,15 @@ All code here is AI-generated via agentic pipelines I architect and direct. I de
 ## Contributions to open source
 
 <!--CONTRIB:START-->
-**30 merged across 10 upstreams** · **12 open** · 28 closed without merge
+**33 merged across 11 upstreams** · **15 open** · 28 closed without merge
 
 | Project | Merged | Recent work |
 | --- | --- | --- |
 | [PostHog/code](https://github.com/PostHog/code) | 11 | feat(settings): add configurable default effort level; fix: show full file path in edit tool view; fix: prevent filepath wrapping in diff panel |
 | [ancsemi/Haven](https://github.com/ancsemi/Haven) | 5 | Keep a reconnected phone receiving channel messages (#5875); Make a DM deleted from the pop-out stay deleted (#5848); Make custom status easy to find on desktop |
 | [clawwork-ai/ClawWork](https://github.com/clawwork-ai/ClawWork) | 5 | refactor: extract repeated typeof IPC guard checks in useContextFolders; refactor: add unified gateway registry to ui-store; refactor: extract SelectionTag component from ChatInput |
-| [nixfred/infomarchy](https://github.com/nixfred/infomarchy) | 3 | feat: let the module strip leave the wallpaper; perf: event-driven refresh on top of the poll - watches built from HOME; fix: recognize Hermes launched via python -m hermes_cli.main |
+| [MyOwnDataCenter/Server](https://github.com/MyOwnDataCenter/Server) | 3 | Add a read-only Kubernetes (k3s) tab to this server; Firewall reach undo: finish #1338 fixes; Expected-full disks: stop the alert, with a Storage control (#1366) |
+| [nixfred/infomarchy](https://github.com/nixfred/infomarchy) | 3 | feat: let the module strip leave the wallpaper; perf: event-driven refresh on top of the poll — watches built from HOME; fix: recognize Hermes launched via python -m hermes_cli.main |
 | [Heroic-Games-Launcher/HeroicGamesLauncher](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher) | 1 | fix: clear GOG presence when disabling the setting |
 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 1 | catalog: repin openrecall-memory to 0.4.0 (backup/restore/verify/rekey) |
 | [OpenGamingCollective/ScopeBuddy](https://github.com/OpenGamingCollective/ScopeBuddy) | 1 | fix(package): add xwayland to PATH so nested gamescope spawns Xwayland |
@@ -63,11 +64,14 @@ In flight:
 
 | Project | Open PRs |
 | --- | --- |
+| [MyOwnDataCenter/Modc-app-store](https://github.com/MyOwnDataCenter/Modc-app-store) | Document the modc command alongside the Server CLI rename |
+| [MyOwnDataCenter/Server](https://github.com/MyOwnDataCenter/Server) | Rename the CLI to modc and keep omarchy-server as a thin alias |
+| [MyOwnDataCenter/app-store](https://github.com/MyOwnDataCenter/app-store) | Document the modc command alongside the Server CLI rename |
 | [PozzettiAndrea/ComfyUI-TRELLIS2](https://github.com/PozzettiAndrea/ComfyUI-TRELLIS2) | free each stage model after use (TRELLIS2_FREE_MODELS) - the host-RAM ceiling in #150 |
 | [SimonSchubert/omalauncher](https://github.com/SimonSchubert/omalauncher) | Add CONTRIBUTING.md and issue templates; Security housekeeping: SECURITY.md, Dependabot, and the actions pinned to commit SHAs |
 | [omacom/omarchy](https://github.com/omacom/omarchy) | docs: add BIOS/MBR Limine verify and rollback path; Fix AI crash diagnosis: load omarchy-diagnose-crash skill; Grow the weather panel so long language labels do not overlap °C; Allow TRIM through dm-crypt on encrypted installs |
 | [omacom/radio.omarchy.org](https://github.com/omacom/radio.omarchy.org) | Add track: Reverb256 - Epoch Reset |
-| [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | Add Quill - Canadian government data server 🤖🤖🤖 |
+| [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | Add Quill — Canadian government data server 🤖🤖🤖 |
 | [yaredow/omastream](https://github.com/yaredow/omastream) | fix: support Zen browser for yt-dlp cookie extraction |
 
 _Auto-generated weekly by GitHub Actions from the GitHub search API, merged state verified per PR. Excludes `reverb256/*`, `maplespike/*`._
