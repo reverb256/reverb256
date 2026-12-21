@@ -80,14 +80,14 @@ _Auto-generated weekly by GitHub Actions from the GitHub search API, merged stat
 <!--RECENT:START-->
 | Date | Project | PR |
 | --- | --- | --- |
-| 2026-12-05 | `reverb256/radio-reverb256-ca` | [feat: redesign station page as single-screen command center](https://github.com/reverb256/radio-reverb256-ca/pull/40) |
-| 2026-12-05 | `reverb256/radio-reverb256-ca` | [fix: make dashboard body a flex column](https://github.com/reverb256/radio-reverb256-ca/pull/39) |
-| 2026-12-05 | `reverb256/radio-reverb256-ca` | [feat: command-center dashboard with anonymous listener map](https://github.com/reverb256/radio-reverb256-ca/pull/38) |
-| 2026-12-05 | `reverb256/radio-reverb256-ca` | [feat: Talk Radio / Music shell and canonical hosts](https://github.com/reverb256/radio-reverb256-ca/pull/37) |
-| 2026-12-05 | `reverb256/radio-reverb256-ca` | [fix: standby label in the live player](https://github.com/reverb256/radio-reverb256-ca/pull/36) |
-| 2026-12-05 | `reverb256/radio-reverb256-ca` | [feat: live station player](https://github.com/reverb256/radio-reverb256-ca/pull/35) |
-| 2026-12-05 | `reverb256/radio-reverb256-ca` | [fix: base path must end in a slash](https://github.com/reverb256/radio-reverb256-ca/pull/34) |
-| 2026-12-05 | `reverb256/radio-reverb256-ca` | [fix: verify real playlist fields, add a JPEG OG card, drop the dead UI kit](https://github.com/reverb256/radio-reverb256-ca/pull/33) |
+| 2026-12-19 | `reverb256/reverb-miner-manager` | [feat: guarded mining swap state machine and receipts](https://github.com/reverb256/reverb-miner-manager/pull/56) |
+| 2026-12-19 | `reverb256/radio-reverb256-ca` | [fix(ci): replace radio merge gate with API-only judge](https://github.com/reverb256/radio-reverb256-ca/pull/83) |
+| 2026-12-19 | `reverb256/reverb256` | [fix(ci): harden merge-when-green gate](https://github.com/reverb256/reverb256/pull/17) |
+| 2026-12-19 | `reverb256/reverb-miner-manager` | [fix: close open issues and restore dropped gaps](https://github.com/reverb256/reverb-miner-manager/pull/55) |
+| 2026-12-19 | `maplespike/quill` | [fix(license): restore unmodified AGPL-3.0 text for detector (#1540)](https://github.com/maplespike/quill/pull/1567) |
+| 2026-12-19 | `reverb256/freebuff-flake` | [ci: use hosted runners and harden public workflows](https://github.com/reverb256/freebuff-flake/pull/4) |
+| 2026-12-19 | `reverb256/building-in-public` | [docs: remove personal name from AGENTS.md voice guidance](https://github.com/reverb256/building-in-public/pull/4) |
+| 2026-12-19 | `reverb256/reverb-miner-manager` | [ci: move public repo workflows to GitHub-hosted runners](https://github.com/reverb256/reverb-miner-manager/pull/54) |
 
 _Auto-updated weekly by GitHub Actions._
 <!--RECENT:END-->
