@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-21T17:33:34Z",
+  "generated_at": "2026-12-28T18:31:32Z",
   "login": "reverb256",
   "excluded_owners": [
     "reverb256",
     "maplespike"
   ],
   "totals": {
-    "merged": 33,
-    "open": 15,
-    "closed_unmerged": 28,
+    "merged": 34,
+    "open": 23,
+    "closed_unmerged": 29,
     "upstreams": 11,
-    "issues_open": 4,
+    "issues_open": 5,
     "issues_closed": 11
   },
   "upstreams": [
@@ -34,8 +34,8 @@
     },
     {
       "repo": "MyOwnDataCenter/Server",
-      "merged": 3,
-      "open": 1,
+      "merged": 4,
+      "open": 0,
       "url": "https://github.com/MyOwnDataCenter/Server"
     },
     {
@@ -53,7 +53,7 @@
     {
       "repo": "NousResearch/hermes-agent",
       "merged": 1,
-      "open": 0,
+      "open": 1,
       "url": "https://github.com/NousResearch/hermes-agent"
     },
     {
@@ -82,6 +82,14 @@
     }
   ],
   "merged": [
+    {
+      "repo": "MyOwnDataCenter/Server",
+      "number": 1413,
+      "title": "Rename the CLI to modc and keep omarchy-server as a thin alias",
+      "url": "https://github.com/MyOwnDataCenter/Server/pull/1413",
+      "created_at": "2026-12-16T19:03:55Z",
+      "merged_at": "2026-12-22T14:01:12Z"
+    },
     {
       "repo": "MyOwnDataCenter/Server",
       "number": 1410,
@@ -349,6 +357,13 @@
   ],
   "open": [
     {
+      "repo": "Hopelezz/omajelly",
+      "number": 2,
+      "title": "fix: register local QML component types in qmldir",
+      "url": "https://github.com/Hopelezz/omajelly/pull/2",
+      "created_at": "2026-12-26T23:01:05Z"
+    },
+    {
       "repo": "MyOwnDataCenter/Modc-app-store",
       "number": 8,
       "title": "Document the modc command alongside the Server CLI rename",
@@ -356,18 +371,18 @@
       "created_at": "2026-12-16T19:06:29Z"
     },
     {
-      "repo": "MyOwnDataCenter/Server",
-      "number": 1413,
-      "title": "Rename the CLI to modc and keep omarchy-server as a thin alias",
-      "url": "https://github.com/MyOwnDataCenter/Server/pull/1413",
-      "created_at": "2026-12-16T19:03:55Z"
-    },
-    {
       "repo": "MyOwnDataCenter/app-store",
       "number": 30,
       "title": "Document the modc command alongside the Server CLI rename",
       "url": "https://github.com/MyOwnDataCenter/app-store/pull/30",
       "created_at": "2026-12-16T19:06:27Z"
+    },
+    {
+      "repo": "NousResearch/hermes-agent",
+      "number": 177500,
+      "title": "fix(gateway): drop kanban subscriptions on permanent local wake refusal",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/177500",
+      "created_at": "2026-12-27T21:05:28Z"
     },
     {
       "repo": "PozzettiAndrea/ComfyUI-TRELLIS2",
@@ -389,6 +404,41 @@
       "title": "Security housekeeping: SECURITY.md, Dependabot, and the actions pinned to commit SHAs",
       "url": "https://github.com/SimonSchubert/omalauncher/pull/331",
       "created_at": "2026-11-21T19:04:23Z"
+    },
+    {
+      "repo": "can1357/oh-my-pi",
+      "number": 24464,
+      "title": "feat(coding-agent): add OpenRecall memory backend",
+      "url": "https://github.com/can1357/oh-my-pi/pull/24464",
+      "created_at": "2026-12-26T01:16:05Z"
+    },
+    {
+      "repo": "omacom/omarchy",
+      "number": 25198,
+      "title": "Install xpadneo rules when the signed module is already present",
+      "url": "https://github.com/omacom/omarchy/pull/25198",
+      "created_at": "2026-12-28T01:52:24Z"
+    },
+    {
+      "repo": "omacom/omarchy",
+      "number": 25192,
+      "title": "Do not treat local sbctl keys as enrolled in Vendor Mode",
+      "url": "https://github.com/omacom/omarchy/pull/25192",
+      "created_at": "2026-12-28T00:49:07Z"
+    },
+    {
+      "repo": "omacom/omarchy",
+      "number": 24959,
+      "title": "fix(splash): remove stale seatd socket on every splash exit (v4-6-3 backport)",
+      "url": "https://github.com/omacom/omarchy/pull/24959",
+      "created_at": "2026-12-26T23:03:04Z"
+    },
+    {
+      "repo": "omacom/omarchy",
+      "number": 24898,
+      "title": "Promote the boot switch through Limine's EFI fallback loader",
+      "url": "https://github.com/omacom/omarchy/pull/24898",
+      "created_at": "2026-12-26T17:58:53Z"
     },
     {
       "repo": "omacom/omarchy",
@@ -420,17 +470,31 @@
     },
     {
       "repo": "omacom/omarchy",
-      "number": 9509,
-      "title": "Refresh the bar clock on wake so it does not sit stale after suspend",
-      "url": "https://github.com/omacom/omarchy/pull/9509",
-      "created_at": "2026-08-31T23:36:59Z"
-    },
-    {
-      "repo": "omacom/omarchy",
       "number": 9279,
       "title": "Tag Vivaldi's window class case-insensitively in browser.lua",
       "url": "https://github.com/omacom/omarchy/pull/9279",
       "created_at": "2026-08-31T00:50:57Z"
+    },
+    {
+      "repo": "omacom/omarchy-boot-secure",
+      "number": 41,
+      "title": "Refuse User Mode append when sbctl KEK is not enrolled",
+      "url": "https://github.com/omacom/omarchy-boot-secure/pull/41",
+      "created_at": "2026-12-28T00:45:56Z"
+    },
+    {
+      "repo": "omacom/omarchy-boot-secure",
+      "number": 40,
+      "title": "Scope DKMS preflight checks to linux-omarchy kernels",
+      "url": "https://github.com/omacom/omarchy-boot-secure/pull/40",
+      "created_at": "2026-12-26T22:49:24Z"
+    },
+    {
+      "repo": "omacom/omarchy-pkgs",
+      "number": 6974,
+      "title": "Guard xpadneo udev rules when the driver is absent",
+      "url": "https://github.com/omacom/omarchy-pkgs/pull/6974",
+      "created_at": "2026-12-28T06:42:54Z"
     },
     {
       "repo": "omacom/radio.omarchy.org",
@@ -589,6 +653,13 @@
       "created_at": "2026-09-01T00:54:08Z"
     },
     {
+      "repo": "omacom/omarchy",
+      "number": 9509,
+      "title": "Refresh the bar clock on wake so it does not sit stale after suspend",
+      "url": "https://github.com/omacom/omarchy/pull/9509",
+      "created_at": "2026-08-31T23:36:59Z"
+    },
+    {
       "repo": "peteonrails/voxtype",
       "number": 821,
       "title": "chore(deps): bump async-trait to 0.1.92 (fix clippy::double_must_use on stable 1.99)",
@@ -653,6 +724,13 @@
     }
   ],
   "issues": [
+    {
+      "repo": "omacom/omarchy-pkgs",
+      "number": 6604,
+      "title": "Package request: signed gpu-unlock module (RTX 20/30/40 GSP tensor unlock) for Secure Boot lockdown",
+      "url": "https://github.com/omacom/omarchy-pkgs/issues/6604",
+      "created_at": "2026-12-24T16:37:18Z"
+    },
     {
       "repo": "omacom/omarchy",
       "number": 22835,
