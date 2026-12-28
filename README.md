@@ -84,14 +84,14 @@ _Auto-generated weekly by GitHub Actions from the GitHub search API, merged stat
 <!--RECENT:START-->
 | Date | Project | PR |
 | --- | --- | --- |
-| 2026-12-19 | `reverb256/reverb-miner-manager` | [feat: guarded mining swap state machine and receipts](https://github.com/reverb256/reverb-miner-manager/pull/56) |
-| 2026-12-19 | `reverb256/radio-reverb256-ca` | [fix(ci): replace radio merge gate with API-only judge](https://github.com/reverb256/radio-reverb256-ca/pull/83) |
-| 2026-12-19 | `reverb256/reverb256` | [fix(ci): harden merge-when-green gate](https://github.com/reverb256/reverb256/pull/17) |
-| 2026-12-19 | `reverb256/reverb-miner-manager` | [fix: close open issues and restore dropped gaps](https://github.com/reverb256/reverb-miner-manager/pull/55) |
-| 2026-12-19 | `maplespike/quill` | [fix(license): restore unmodified AGPL-3.0 text for detector (#1540)](https://github.com/maplespike/quill/pull/1567) |
-| 2026-12-19 | `reverb256/freebuff-flake` | [ci: use hosted runners and harden public workflows](https://github.com/reverb256/freebuff-flake/pull/4) |
-| 2026-12-19 | `reverb256/building-in-public` | [docs: remove personal name from AGENTS.md voice guidance](https://github.com/reverb256/building-in-public/pull/4) |
-| 2026-12-19 | `reverb256/reverb-miner-manager` | [ci: move public repo workflows to GitHub-hosted runners](https://github.com/reverb256/reverb-miner-manager/pull/54) |
+| 2026-12-28 | `reverb256/reverb-miner-manager` | [fix(ai-fleet): split router client and operator bearer tokens](https://github.com/reverb256/reverb-miner-manager/pull/78) |
+| 2026-12-28 | `reverb256/reverb-miner-manager` | [feat: show in-flight inference request origins](https://github.com/reverb256/reverb-miner-manager/pull/77) |
+| 2026-12-28 | `reverb256/reverb-miner-manager` | [chore: drop retired Radeon GPU mappings](https://github.com/reverb256/reverb-miner-manager/pull/76) |
+| 2026-12-28 | `maplespike/quill` | [fix(chart): declare suspended legacy ingest pipelines (#1365)](https://github.com/maplespike/quill/pull/1596) |
+| 2026-12-28 | `reverb256/reverb-miner-manager` | [feat: show where inference requests are coming from](https://github.com/reverb256/reverb-miner-manager/pull/75) |
+| 2026-12-28 | `reverb256/reverb-miner-manager` | [fix(ai-fleet): skip authenticated /metrics without a router token](https://github.com/reverb256/reverb-miner-manager/pull/74) |
+| 2026-12-27 | `reverb256/reverb-miner-manager` | [fix(desktop-card): draw card gradient on a native Rectangle](https://github.com/reverb256/reverb-miner-manager/pull/73) |
+| 2026-12-27 | `maplespike/quill` | [chore: add Worktrunk project hooks (.config/wt.toml)](https://github.com/maplespike/quill/pull/1594) |
 
 _Auto-updated weekly by GitHub Actions._
 <!--RECENT:END-->
